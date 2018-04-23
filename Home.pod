@@ -1,7 +1,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<c><h1><marquee><b><i> MAKE IN INDIA</b><font size="24"></i></b></marquee></c>
+<c><h1><b><i> MAKE IN INDIA</b><font size="24"></i></b></c>
 </head>
 
 <body bgcolor= "black" left margin="45">
